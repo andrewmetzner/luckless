@@ -1,0 +1,21 @@
+#+POST-TITLE: protected post demo
+#+TIME: 2024-05-01T12:00:00+00:00
+#+TAGS: #meta
+#+PUBLIC: YES
+#+PROTECTED: YES
+#+PASSWORD: luckless
+#+PASSWORD-HINT: the name of this software
+
+this content is only visible after entering the correct password.
+
+the password for this demo post is: *luckless*
+
+to protect your own posts, add these headers:
+
+#+BEGIN_EXAMPLE
+#+PROTECTED: YES
+#+PASSWORD: your-secret-password
+#+PASSWORD-HINT: optional hint shown to readers
+#+END_EXAMPLE
+
+the password is hashed with SHA-256 at build time. the hash and base64-encoded content are embedded in the HTML. decryption happens entirely in the browser — the password never leaves the client.

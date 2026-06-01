@@ -1,0 +1,8 @@
+#+BEGIN_EXPORT html
+<footer class="blog-footer">
+  Powered by <a href="https://github.com/example/luckless">luckless</a> · GNU Emacs &amp; Org mode
+</footer>
+</div><!-- .blog-wrap -->
+</body>
+</html>
+#+END_EXPORT

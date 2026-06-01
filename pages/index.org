@@ -1,0 +1,13 @@
+#+TITLE: home
+
+#+BEGIN_EXPORT html
+<div class="page-content">
+  <h1>welcome</h1>
+  <p>this is a sample luckless site. edit <code>pages/index.org</code> to change this page.</p>
+  <ul>
+    <li><a href="/about.html">about</a></li>
+    <li><a href="/projects/">projects</a></li>
+    <li><a href="/blog/">blog</a></li>
+  </ul>
+</div>
+#+END_EXPORT

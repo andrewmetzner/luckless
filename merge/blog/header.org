@@ -1,0 +1,10 @@
+#+BEGIN_EXPORT html
+<body>
+<div class="blog-wrap">
+  <header class="blog-header">
+    <div class="blog-title"><a href="/blog/">blog</a></div>
+    <nav class="blog-nav">
+      <a href="/blog/">posts</a> · <a href="/blog/tags">tags</a> · <a href="/blog/archive">archive</a> · <a href="/blog/index.atom">feed</a> · <a href="/">home</a>
+    </nav>
+  </header>
+#+END_EXPORT

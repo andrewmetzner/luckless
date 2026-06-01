@@ -1,0 +1,32 @@
+#+POST-TITLE: an example post
+#+TIME: 2024-03-20T12:00:00+00:00
+#+TAGS: #example #org-mode
+#+PUBLIC: YES
+
+luckless uses org-mode for blog posts. most org formatting works out of the box.
+
+** headings
+
+use =**= for section headings inside a post.
+
+** code blocks
+
+#+BEGIN_SRC emacs-lisp
+(message "hello from org-mode")
+#+END_SRC
+
+** links and emphasis
+
+- *bold text*
+- /italic text/
+- =inline code=
+- [[https://example.com][a link]]
+
+** lists
+
+1. ordered list item
+2. another item
+3. third item
+
+- unordered list
+- also works fine

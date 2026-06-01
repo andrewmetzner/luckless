@@ -1,0 +1,23 @@
+#+POST-TITLE: hello, world
+#+TIME: 2024-01-15T12:00:00+00:00
+#+TAGS: #meta
+#+PUBLIC: YES
+
+this is a sample blog post. edit or delete it and add your own posts to the =posts/= directory.
+
+posts are sorted by date (newest first). the date comes from the =#+TIME:= header.
+
+** writing posts
+
+create a new =.org= file in =posts/= with these headers:
+
+#+BEGIN_EXAMPLE
+#+POST-TITLE: my post title
+#+TIME: 2024-06-01T12:00:00+00:00
+#+TAGS: #tag1 #tag2
+#+PUBLIC: YES
+
+post body goes here.
+#+END_EXAMPLE
+
+run =make blog= to rebuild.

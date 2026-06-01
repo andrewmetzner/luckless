@@ -1,0 +1,11 @@
+#+TITLE: projects
+
+#+BEGIN_EXPORT html
+<div class="page-content">
+  <h1>projects</h1>
+  <p>edit <code>pages/projects/index.org</code> to list your projects.</p>
+  <ul>
+    <li><strong>luckless</strong> — static site generator in Emacs Lisp (<a href="https://github.com/example/luckless">source</a>)</li>
+  </ul>
+</div>
+#+END_EXPORT
